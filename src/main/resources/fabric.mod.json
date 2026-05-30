@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "autodripstone",
+  "version": "${version}",
+  "name": "Autodripstone",
+  "description": "Logs all player commands to Discord",
+  "authors": ["pandominator2-lang"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.autodripstone.AutodripstoneServer"
+    ],
+    "client": [
+      "com.autodripstone.AutodripstoneClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}

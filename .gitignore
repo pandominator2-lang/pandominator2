@@ -1,0 +1,28 @@
+# gradle
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+.eclipse/
+.classpath
+.project
+.settings/
+
+# idea
+.idea/
+*.iml
+*.ipr
+*.iws
+.run/
+
+# vscode
+.vscode/
+.factorypath
+
+# macos
+*.DS_Store
+
+# other
+*.log
